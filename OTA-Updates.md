@@ -24,7 +24,7 @@ If you do not see the clock IP address listed under network ports, see the mDNS 
 - Click the Upload button in the Arduino IDE to upload your new file.  If a successful connection is made, the output window of the IDE should show Uploading..........
 - After the upload completes, the clock will automatically reboot and execute your new code.
 
-**NOTE**: If the clock does not beginning receiving data within about 20 seconds, it will leave the upload mode and return to the previous clock mode.  If this happens, simply reissue the browser /otaupdate command to enter the OTA update mode again.  Since this window is relatively short, it is recommended that you already have the Arduino IDE open and your code verifided and ready to upload prior to putting the clock in update mode.
+**NOTE**: If the clock does not beginning receiving data within about 20 seconds, it will leave the upload mode and return to the previous clock mode.  If this happens, simply reissue the browser /otaupdate command to enter the OTA update mode again.  Since this window is relatively short, it is recommended that you already have the Arduino IDE open and your code verified and ready to upload prior to putting the clock in update mode.
 
 ## Performing an OTA Reboot/Restart
 In addition to uploading code to the clock, you can also remotely issue a reboot or restart of the clock.  The clock may be in any mode and the reboot will occur within a few seconds of issuing the restart command.
