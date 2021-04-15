@@ -5,7 +5,14 @@ The LED matrix clock is composed from 400 WS2812b pixels.  It is controlled via 
 
 The frame and enclosure is a simply pine box with a plywood backer board and an acrylic sheet front.  It is pretty simple build without the need for any specialty tools or skills.  A full parts list and build details can be found at [Resinchem Tech Blog](https://resinchemtech.blogspot.com/2021/04/ws2812b-led-matrix-clock-scoreboard-and.html).
 
-Key features include:
+## Key Features:
+* Multiple large number 'fonts': original 7-segment, modern or hybrid
+* Temperature can display indoor or outdoor temperature (via MQTT/External service) in F or C
+* Scoreboard supports 3 character "team names" (e.g. DET, BOS, IND, - or any 3 characters you define).
+* User controllable colors for all display modes
+* Text display supports almost all ASCII characters from 32-122 (except for a couple reserved characters)
+* Text display effects, including flash, flash alternate, fade in/out, appear/appear flash and rainbow
+* Control via 30+ MQTT commands, local buttons or built-in web browser
 
 
 ### More information coming soon.  Check back!
