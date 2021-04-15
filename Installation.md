@@ -9,10 +9,10 @@ If you haven't programmed with the ESP8266 in the Arduino IDE before, you will n
 Next, go the Boards Manager and search for 'ESP8266'. Select the `ESP8266 by Community` and install.  If you need additional assistance with installing the board core, see [Installing Additional Cores](https://www.arduino.cc/en/Guide/Cores).
 
 ## Download the Arduino files from this repository
-The recommended way to do this is to go to the [latest release](https://github.com/Resinchem/LED-Matrix-Clock_WS2812b/releases), scroll down to the Assets and download the Source Code (zip) or Source Code (tar.gz) file.  Unzip this file into a temporary location on your local machine.  For the Arduino sketch, we are interested in the 'matrix_clock_main' folder.  The other folders are references or for use in Home Assistant.
+The recommended way to do this is to go to the [latest release](https://github.com/Resinchem/LED-Matrix-Clock_WS2812b/releases), scroll down to the Assets and download the Source Code (zip) or Source Code (tar.gz) file.  Unzip this file into a temporary location on your local machine.  For the Arduino sketch, we are interested in the 'arduino' folder.  The other folders are references or for use in Home Assistant.
 
 ## Move the Clock Sketch Files to your Arduino Projects
-Create a new folder in your Arduino project location (for Windows, the default is /Documents/Arduino).  Copy the entire matrix_clock_main folder into this newly created project folder.  When complete, your folder and file structure should look something like this:
+Create a new folder in your Arduino project location (for Windows, the default is /Documents/Arduino).  Copy the entire contents of the arduino folder into this newly created project folder.  When complete, your folder and file structure should look something like this:
 
 ![ArduinoFileStruct](https://user-images.githubusercontent.com/55962781/108599914-e4a56a80-7361-11eb-9e3e-e15a2d8701d9.jpg)
 
