@@ -4,7 +4,7 @@ The first time you boot your new clock (or if you have powered down, removed or 
 ### The Boot Process
 When the clock is powered up, a boot process will begin.  First, the clock will attempt to connect to your wifi.  Pixels will light in green, starting with pixel 1, then pixel 2, etc. while the boot process and wifi connection occurs:
 
-
+![boot_process](https://user-images.githubusercontent.com/55962781/114886775-d3af2d80-9dd5-11eb-9317-2705f651ebfd.jpg)
 
 This process normally only takes a few seconds and should complete well before the first row is fully lit.  If wifi connection takes more than 1 minute, the wifi connection will be aborted and the clock will not be accessible via wifi.  Check your wifi settings in the Credentials.h file (see below).
 
@@ -12,7 +12,7 @@ Once wifi is successfully connected, the clock will attempt to connect to your M
 
 Finally, the over-the-air (OTA) updating will be enabled.  This is indicated by about a 2 second display of "UPLOAD" in red on the clock display:
 
-
+![upload](https://user-images.githubusercontent.com/55962781/114886898-f4778300-9dd5-11eb-80d7-0e9a796c955a.jpg)
 
 This **does not** mean that any upload is occurring, nor that you can upload a new file at this point.  It is simply indicating that the OTA module is starting and that the mDNS port is broadcasting.  For more information on enabling OTA mode to load a new sketch, see [OTA Updates](https://github.com/Resinchem/LED-Matrix-Clock_WS2812b/wiki/OTA-Updates).  Once the boot and startup processes have completed, the clock will show the time (or other default mode if you changed this in the Settings.h file - see below).
 
