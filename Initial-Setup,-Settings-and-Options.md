@@ -14,7 +14,7 @@ Finally, the over-the-air (OTA) updating will be enabled.  This is indicated by 
 
 
 
-This **does not** mean that any upload is occurring, nor that you can upload a new file at this point.  It is simply indicating that the OTA module is starting and that the mDNS port is broadcasting.  For more information on enabling OTA mode to load a new sketch, see [OTA Updates](https://github.com/Resinchem/3D-LED-Clock/wiki/OTA-Updates).  Once the boot and startup processes have completed, the clock will show the time (or other default mode if you changed this in the Settings.h file - see below).
+This **does not** mean that any upload is occurring, nor that you can upload a new file at this point.  It is simply indicating that the OTA module is starting and that the mDNS port is broadcasting.  For more information on enabling OTA mode to load a new sketch, see [OTA Updates](https://github.com/Resinchem/LED-Matrix-Clock_WS2812b/wiki/OTA-Updates).  Once the boot and startup processes have completed, the clock will show the time (or other default mode if you changed this in the Settings.h file - see below).
 
 ### Setting the Clock
 The very first time you boot the clock, or if the RTC module has a dead or missing battery, the time will show the time of the last compile of the matrix_clock.ino file.  To update the time, launch the web browser (enter IP address of the board into a browser on the same network as the clock) and utilize the 'Set Date/Time' feature to update the clock to the current time.  If you have enabled MQTT, you may also update the time via MQTT commands.  See [MQTT / Home Assistant Integration](https://github.com/Resinchem/LED-Matrix-Clock_WS2812b/wiki/MQTT-%5C---Home-Assistant-Integration) for more details on using MQTT.
