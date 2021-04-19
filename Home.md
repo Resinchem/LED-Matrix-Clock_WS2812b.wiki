@@ -15,4 +15,4 @@ The frame and enclosure is a simply pine box with a plywood backer board and an 
 * Control via 30+ MQTT commands, local buttons or built-in web browser
 
 
-### More information coming soon.  Check back!
+### See the other wiki pages for details on installation, configuration and options.
